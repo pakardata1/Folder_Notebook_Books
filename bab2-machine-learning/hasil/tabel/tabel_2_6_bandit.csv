@@ -1,0 +1,5 @@
+strategi,imbalan_kumulatif,regret,porsi_program_terbaik
+Acak,481.653,118.347,0.333
+"ε-greedy (ε=0,1)",567.457,32.543,0.767
+UCB1,553.153,46.847,0.677
+Thompson Sampling,580.083,19.917,0.86

@@ -1,0 +1,5 @@
+kebijakan,imbalan_per_musim,episode_hingga_stabil,tindakan_kelembapan_0_4
+Acak,31.4,,-
+Aturan tetap (siram sedikit),34.4,,-
+Q-learning,79.4,917.2,"banyak, banyak, sedikit, tidak, tidak"
+SARSA,79.4,912.0,"banyak, banyak, sedikit, tidak, tidak"
